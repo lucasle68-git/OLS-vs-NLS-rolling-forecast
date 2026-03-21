@@ -59,7 +59,7 @@ jupyter notebook Tutorial5.ipynb
 
 ## Takeaway
 
-> More parameters ≠ better forecasts. When reliable economic theory exists, embedding structural knowledge into models reduces overfitting and produces more robust out-of-sample predictions — a principle that extends well beyond option pricing.
+> More parameters ≠ better forecasts. When reliable economic theory exists, embedding structural knowledge into models reduces overfitting and produces more robust out-of-sample predictions, a principle that extends well beyond option pricing.
 
 ---
 
